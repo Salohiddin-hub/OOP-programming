@@ -1,0 +1,14 @@
+========================================
+       SALES & RESERVATION REPORT       
+========================================
+Total Orders:       2
+Total Reservations: 0
+Total Revenue:      $20.25
+
+--- Reservation List ---
+No reservations recorded.
+
+--- Order History ---
+Customer: Salohiddin | Paid: $8.10
+Customer: Salohiddin | Paid: $12.15
+========================================
