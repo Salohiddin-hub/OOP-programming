@@ -3,10 +3,8 @@
 *.out
 *.o
 *.obj
-
 # VS Code sozlama fayllari va qovuzloqlari
 .vscode/
-
 # Visual Studio / C++ vaqtinchalik va kesh fayllari
 *.user
 *.suo
@@ -21,3 +19,7 @@ obj/
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+*.txt
+*.text
+*.dat
+*.exe
